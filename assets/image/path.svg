@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="100" viewBox="0 0 72 66" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Define the gradient that the path uses -->
+  <defs>
+    <radialGradient id="paint3_radial_5179_1308" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6a00"/>
+      <stop offset="100%" stop-color="#ff0000"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Your exact path -->
+  <path id="Vector_4"
+        d="M63 12H8.99995C8.00584 12 7.19995 12.8059 7.19995 13.8V51.6C7.19995 52.5941 8.00584 53.4 8.99995 53.4H63C63.9941 53.4 64.8 52.5941 64.8 51.6V13.8C64.8 12.8059 63.9941 12 63 12Z"
+        fill="url(#paint3_radial_5179_1308)" />
+</svg>

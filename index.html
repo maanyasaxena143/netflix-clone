@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Netflix Clone</title>
+    <link rel="stylesheet"href="style.css"> 
+</head>
+<body >
+    
+
+<div class="main">
+    <nav > 
+        <span>
+            <img width="53" src="assets/image/netflix_logo.svg" alt="">
+        </span>
+        <div>
+            <button class ="btn">English</button>
+            <button class="btn btn-red-sm">Sign In</button>
+        </div>
+    </nav>
+<div class ="box">
+</div>
+<div class="hero">
+    <span>Unlimited movies, TV shows and more</span>    
+     <span>Starts at ₹149. Cancel at any time.</span>    
+      <span>Ready to watch? Enter your email to create or restart your membership.</span>    
+<div class="hero-buttons">
+    <input type="text" placeholder="Email Address">
+    <button class ="btn btn-red">Get Started</button>
+</div>
+</div>
+<div class="separation"></div>
+
+
+</div>
+
+
+<div class="netflix-divider">
+  <div class="netflix-curve"></div>
+  <div class="netflix-glow"></div>
+</div>
+
+
+
+<div class="scroll-container">
+     <h2 class="section-heading">Trending Now</h2>
+     <button class="scroll-btn left" onclick="scrollLeft()">&#10094;</button>
+<div id="content-row">
+  <div class="trending"><span class="rank-number">1</span><img src="assets/image/AAAABaW57jWqw0Gs9gqgmW816THwyNfPqphIiruQRFy9KXtt9PTPJpB4kzDKriPcpNjPKCj0itu1Yfjl-CR8rGEokBHPKE4O9lZQHXHRRpUHEelwoKk8lOf4gqlws-HnR2iZeSk4.webp"/></div>
+  <div class="trending"><span class="rank-number">2</span><img src="assets/image/AAAABbseCvMwOHdHL3P32GIeSthQVIKkmQmnbNu_wbWHMBPYCqoED7aOFGjfEz3Uiwpk0rQ3jmRUL0B2ybbso3_rWM5eC6nhyAN7gGBexVG4geRDPKaSImz8A9a7_cun7cT8fTeQ.webp"/></div>
+  <div class="trending"><span class="rank-number">3</span><img src="assets/image/AAAABU73BvQjJgydQFEJ-vZZw9QtO8fL6lIxc71x9tOqxgDWh_BHokCWPIbGC5AxJjDk0D_sIH5KhmmYm9HLr3DKUXg8eo6nzF0rtSI.webp"/></div>
+  <div class="trending"><span class="rank-number">4</span><img src="assets/image/AAAABace3lfDYdvDP5GhS8n6Djz3jW0sjZtFLOYIGR9fQQS48CE1DC8PQ8-DlTy5qKPDPjeQcfX7AVJzFKz2zW2lsbUq5yiYN0g1NmTRk6F4dajOtAdVKLn_bBW6tGbQr22e74Mx.webp"/></div>
+  <div class="trending"><span class="rank-number">5</span><img src="assets/image/AAAABZbQAKTfje7iQmjz3CDN2alSCzni4DeWCOuz8d5BeFa6y54-GhoZbril-cVcwd4xm4iPvaQ1H8ier30PDrbx7RP6ypxPyAPuZPE.webp"/></div>
+  <div class="trending"><span class="rank-number">6</span><img src="assets/image/AAAABVVzJ7Q5ewWWr7Ju9Vpu5gUq1Guy_hTrvChxJceb-sKqWPiIs1YGHsy_iC2mNT5bKs2BepshCHriwd7IQhYM2HPuqd7MBfqMXFL8nXJshtQEi6-KAKZAcSvG7xE3daK4ABuC.webp"/></div>
+  <div class="trending"><span class="rank-number">7</span><img src="assets/image/AAAABYUCgDPIk4LvnEw_j-dC5ca65oxm4yP2Z7RFKlRcN6WYzCwNA4MhTNqTRrSAK9zND3cSjrYEpbQculmTCXPD09ZbvdCosdbuOjc.webp"/></div>
+  <div class="trending"><span class="rank-number">8</span><img src="assets/image/AAAABYGL4_ns5MGTE5-Yd3ZQVB5apyY9yxQ39lxjT_27ehdoGzrxRwNc4osgXEeifcv9yO_MgMySL-p6hMxtQZnIEkZmyglIJ7wm7ik.webp"/></div>
+  <div class="trending"><span class="rank-number">9</span><img src="assets/image/AAAABZbQAKTfje7iQmjz3CDN2alSCzni4DeWCOuz8d5BeFa6y54-GhoZbril-cVcwd4xm4iPvaQ1H8ier30PDrbx7RP6ypxPyAPuZPE.webp"/></div>
+  <div class="trending"><span class="rank-number">10</span><img src="assets/image/AAAABcH5_XDKPeXszDIKUeRk9f8gbZf2IIH_vdf4CNwOb7kql21x-tuHFIQn1NVGFCzD79WrtEa2YEWqbSqJAs8AAOymvo6mcwfQlFM.webp"/></div>
+
+  <button class="scroll-btn left" onclick="scrollLeft()">&#10094;</button>
+  <button class="scroll-btn right" onclick="scrollRight()">&#10095;</button>
+</div>
+<script>
+function scrollLeft() {
+  document.getElementById('content-row').scrollBy({
+    left: -300,
+    behavior: 'smooth'
+  });
+}
+function scrollRight() {
+  document.getElementById('content-row').scrollBy({
+    left: 300,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+
+  
+   
+
+</div>
+        
+
+
+<div class="faq-section">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq">
+    <button class="faq-question">What is Netflix?</button>
+    <div class="faq-answer">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, and more.</div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-question">How much does Netflix cost?</button>
+    <div class="faq-answer">Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</div>
+  </div>
+
+  <div class="faq">
+    <button class="faq-question">Where can I watch?</button>
+    <div class="faq-answer">You can watch anywhere, anytime, on an unlimited number of devices.</div>
+  </div>
+</div>
+
+
+
+<div class="restart-membership">
+  <h2>Ready to watch? Enter your email to create or restart your membership.</h2>
+  <div class="restart-input">
+    <input type="email" placeholder="Email address">
+    <button class="btn btn-red">Get Started</button>
+  </div>
+</div>
+
+<script>
+  const faqQuestions = document.querySelectorAll('.faq-question');
+  faqQuestions.forEach(q => {
+    q.addEventListener('click', () => {
+      const answer = q.nextElementSibling;
+      answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+    });
+  });
+</script>
+
+
+</body>
+</html>
